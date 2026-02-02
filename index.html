@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DERMA-SENSE™</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>DERMA-SENSE™</h1>
+  <p>AI-based preliminary skin assessment</p>
+
+  <form id="skinForm">
+    <label>Upload skin image:</label><br />
+    <input type="file" id="image" required /><br /><br />
+
+    <label>
+      <input type="checkbox" id="highSugar" />
+      High sugar / junk food diet
+    </label><br />
+
+    <label>
+      <input type="checkbox" id="hormonal" />
+      Hormonal imbalance / irregular cycles
+    </label><br />
+
+    <label>
+      <input type="checkbox" id="pollution" />
+      High pollution exposure
+    </label><br /><br />
+
+    <button type="submit">Analyze Skin</button>
+  </form>
+
+  <h3>Result</h3>
+  <pre id="result">Waiting for analysis...</pre>
+
+  <script src="script.js"></script>
+</body>
+</html>
